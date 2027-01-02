@@ -1,9 +1,9 @@
 package com.attendo.attendancanceManagement.controller;
 
-import com.attendo.attendancanceManagement.dto.StudentProfileUpdateDto;
-import com.attendo.attendancanceManagement.dto.StudentRequest;
-import com.attendo.attendancanceManagement.dto.StudentResponse;
-import com.attendo.attendancanceManagement.dto.UpdatePassword;
+import com.attendo.attendancanceManagement.dto.update.StudentProfileUpdateDto;
+import com.attendo.attendancanceManagement.dto.request.StudentRequest;
+import com.attendo.attendancanceManagement.dto.response.StudentResponse;
+import com.attendo.attendancanceManagement.dto.update.UpdatePassword;
 import com.attendo.attendancanceManagement.services.StudentRegistrationService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -37,5 +37,13 @@ public class StudentController {
         return studentRegistrationService.updateStudentPassword(password);
 
     }
+    @DeleteMapping("/delete/{studentId}")
+    public String deleteStudentProfile(@PathVariable Long studentId)
+    {
+        return studentRegistrationService.deleteProfile(studentId);
+
+    }
+
+
 }
 

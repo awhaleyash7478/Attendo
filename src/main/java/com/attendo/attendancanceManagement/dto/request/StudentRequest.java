@@ -1,8 +1,5 @@
-package com.attendo.attendancanceManagement.dto;
+package com.attendo.attendancanceManagement.dto.request;
 
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
 import jakarta.validation.constraints.*;
 import lombok.Data;
 

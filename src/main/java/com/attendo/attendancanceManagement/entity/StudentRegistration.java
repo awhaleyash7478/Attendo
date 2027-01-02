@@ -5,6 +5,8 @@ import jakarta.validation.constraints.*;
 import lombok.Data;
 
 import java.time.LocalDateTime;
+import java.util.List;
+
 @Data
 
 @Table(
@@ -44,9 +46,11 @@ private String collegeName;
 
     private String password;
 @NotNull(message = "Year cannot be null")
-@Min(1)
-@Max(4)
+@Positive(message = "Invalid year")
     private Integer currentYear;
           @NotNull(message = "Creation date cannot be null")
      private LocalDateTime createdAt;
+
+          @OneToMany(mappedBy = "student",cascade = CascadeType.ALL,orphanRemoval = true)
+    private List<SemesterEntity> semesters;
 }

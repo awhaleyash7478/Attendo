@@ -1,7 +1,6 @@
-package com.attendo.attendancanceManagement.dto;
+package com.attendo.attendancanceManagement.dto.response;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
-import jakarta.validation.constraints.*;
 import lombok.Builder;
 import lombok.Data;
 @JsonPropertyOrder({

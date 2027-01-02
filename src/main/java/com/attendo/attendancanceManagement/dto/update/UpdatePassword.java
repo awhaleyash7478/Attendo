@@ -1,4 +1,4 @@
-package com.attendo.attendancanceManagement.dto;
+package com.attendo.attendancanceManagement.dto.update;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

@@ -1,4 +1,4 @@
-package com.attendo.attendancanceManagement.dto;
+package com.attendo.attendancanceManagement.dto.update;
 
 import lombok.Data;
 

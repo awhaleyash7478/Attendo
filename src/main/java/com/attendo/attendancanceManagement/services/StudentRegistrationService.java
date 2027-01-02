@@ -1,13 +1,12 @@
 package com.attendo.attendancanceManagement.services;
 
-import com.attendo.attendancanceManagement.dto.StudentProfileUpdateDto;
-import com.attendo.attendancanceManagement.dto.StudentRequest;
-import com.attendo.attendancanceManagement.dto.StudentResponse;
-import com.attendo.attendancanceManagement.dto.UpdatePassword;
+import com.attendo.attendancanceManagement.dto.update.StudentProfileUpdateDto;
+import com.attendo.attendancanceManagement.dto.request.StudentRequest;
+import com.attendo.attendancanceManagement.dto.response.StudentResponse;
+import com.attendo.attendancanceManagement.dto.update.UpdatePassword;
 import com.attendo.attendancanceManagement.entity.StudentRegistration;
 import com.attendo.attendancanceManagement.exception.StudentNotFoundException;
 import com.attendo.attendancanceManagement.repository.StudentRegistrationRepo;
-import lombok.Builder;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -60,22 +59,28 @@ private final PasswordEncoder passwordEncoder;
             studentRegistration.setFullName(studentRequest.getFullName());
 
 
-        }else if(studentRequest.getCollegeName()!=null)
+        }
+        if(studentRequest.getCollegeName()!=null)
         {
             studentRegistration.setCollegeName(studentRequest.getCollegeName());
-        }else if(studentRequest.getDepartment()!=null)
+        }
+        if(studentRequest.getDepartment()!=null)
         {
             studentRegistration.setDepartment(studentRequest.getDepartment());
-        }else if(studentRequest.getCurrentYear()!=null)
+        }
+        if(studentRequest.getCurrentYear()!=null)
         {
             studentRegistration.setCurrentYear(studentRequest.getCurrentYear());
-        }else if(studentRequest.getEmail()!=null)
+        }
+        if(studentRequest.getEmail()!=null)
         {
             studentRegistration.setEmail(studentRequest.getEmail());
-        }else if(studentRequest.getPhoneNo()!=null)
+        }
+        if(studentRequest.getPhoneNo()!=null)
         {
             studentRegistration.setPhoneNo(studentRequest.getPhoneNo());
-        }else if(studentRequest.getRollNumber()!=null)
+        }
+        if(studentRequest.getRollNumber()!=null)
         {
             studentRegistration.setRollNumber(studentRequest.getRollNumber());
 
@@ -112,6 +117,7 @@ private final PasswordEncoder passwordEncoder;
             return "Incorrect Password";
         }
     }
+
 
 
 }
